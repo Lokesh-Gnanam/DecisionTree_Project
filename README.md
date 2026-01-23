@@ -4,7 +4,6 @@
 
 # Predictive Analysis with Decision Trees
 
-## 📌 Project Overview
 Decision Trees are one of the most intuitive and powerful machine learning algorithms used for both **classification** and **regression** tasks.  
 This project demonstrates how Decision Trees can be built, optimized, and evaluated using real-world datasets. It also focuses on solving the problem of **overfitting** using **pruning techniques**.
 
